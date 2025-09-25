@@ -1,0 +1,14 @@
+{
+    "manifest_version": 3,
+    "name": "Flappy Bird Popup",
+    "version": "1.0",
+    "description": "Play Flappy Bird inside a Chrome extension popup!",
+    "action": {
+      "default_popup": "popup.html",
+      "default_icon": "icon.png"
+    },
+    "icons": {
+      "128": "icon.png"
+    }
+  }
+  
